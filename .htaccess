@@ -1,0 +1,34 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+</IfModule>
+
+//BAD REQUEST
+ErrorDocument 400 /error/400/index.html
+
+//AUTH REQUIRED
+ErrorDocument 401 /error/401/index.html
+
+//FORBIDDEN
+ErrorDocument 403 /error/403/index.html
+
+//NOT FOUND
+ErrorDocument 404 /error/404/index.html
+
+//INTERNAL SERVER ERROR
+ErrorDocument 500 /error/500/index.html
+
+     
+//301 Redirect Entire Directory
+RedirectMatch 301 ^/text-invaders(.*)  /projects/   
+
+//301 Redirect Entire Directory
+RedirectMatch 301 ^/files/backroom/webcams(.*)  /projects/    
+
+//301 Redirect Entire Directory
+RedirectMatch 301 ^/projects/index.html  /
+
+//301 Redirect Entire Directory
+RedirectMatch 301 ^/photography(.*)  /
+
+//301 Redirect to new site
+Redirect 301 /index.html https://lfils658.github.io/
