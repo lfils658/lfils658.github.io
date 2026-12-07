@@ -1,34 +1,11 @@
-<IfModule mod_rewrite.c>
+# Rewrite Rules
 RewriteEngine On
-</IfModule>
 
-//BAD REQUEST
-ErrorDocument 400 /error/400/index.html
+# Remove www
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
 
-//AUTH REQUIRED
-ErrorDocument 401 /error/401/index.html
-
-//FORBIDDEN
-ErrorDocument 403 /error/403/index.html
-
-//NOT FOUND
-ErrorDocument 404 /error/404/index.html
-
-//INTERNAL SERVER ERROR
-ErrorDocument 500 /error/500/index.html
-
-     
-//301 Redirect Entire Directory
-RedirectMatch 301 ^/text-invaders(.*)  /projects/   
-
-//301 Redirect Entire Directory
-RedirectMatch 301 ^/files/backroom/webcams(.*)  /projects/    
-
-//301 Redirect Entire Directory
-RedirectMatch 301 ^/projects/index.html  /
-
-//301 Redirect Entire Directory
-RedirectMatch 301 ^/photography(.*)  /
-
-//301 Redirect to new site
-Redirect 301 /index.html https://lfils658.github.io/
+# Remove trailing slash
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} (.+)/$
+RewriteRule ^(.+)/$ /$1 [L,R=301]
