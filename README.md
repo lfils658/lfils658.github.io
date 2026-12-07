@@ -1,3 +1,3 @@
 # [lfils658.github.io](https://lfils658.github.io/)
-The homepage is currently a mirror of the [LFILS658 Main Website](http:///lfils658.atwebpages.com/). 
-lfils658.github.io also hosts deployments of projects on GitHub, including [Startpage](https://github.com/lfils658/startpage).
+Currently migrating LFILS658 HOMEPAGE from [http:///lfils658.atwebpages.com/](http:///lfils658.atwebpages.com/) to here. 
+Some LFILS658 Projects are also coming to GitHub soon. 
