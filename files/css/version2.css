@@ -33,6 +33,7 @@ body {
         background-attachment: fixed;
         backdrop-filter: blur(8px);
         text-shadow: 5px 5px 50px black;
+        padding: 0px;
 }
 
 #section2 {
