@@ -66,6 +66,7 @@ body {
 }
 #moreLinks > a {
     text-decoration: none !important;
+    font-size: 120%;
 }
 
 #navbar {
