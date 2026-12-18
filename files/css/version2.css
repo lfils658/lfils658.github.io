@@ -80,7 +80,7 @@ body {
         font-size: 75%;
 }
 
-#section2List {
+#projectsList {
         text-align: left;
         width: calc(50% - 15px);
         margin: 0;
@@ -88,7 +88,7 @@ body {
         align-items: center;
 }
 
-#section2Title {
+#projectsTitle {
         text-align: center;
         width: 50%;
         margin: 0;
