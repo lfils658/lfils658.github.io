@@ -62,6 +62,7 @@ body {
 
 #moreLinks{
     text-decoration: none !important;
+    font-size: 120%;
 }
 #moreLinks > a {
     text-decoration: none !important;
