@@ -215,3 +215,8 @@ a:active {
         animation-direction: normal;
         animation-fill-mode: none;
 }
+
+.fa-up-right-from-square {
+        vertical-align: super;
+        font-size: 50%;
+}
