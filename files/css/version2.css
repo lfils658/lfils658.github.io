@@ -70,10 +70,12 @@ body {
 
 #navbar {
         position: absolute;
-        bottom: 50px;
+        bottom: 75px;
         width: 100vw;
         text-align: center;
         font-family: 'consolas', monospace;
+        padding: none;
+        margin: 0;
 }
 
 #navbar td {
