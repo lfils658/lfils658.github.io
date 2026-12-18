@@ -104,11 +104,11 @@ body {
 }
 
 @media (max-width: 500px) {
-        #section2Title {
+        #projectsTitle {
                 width: 100vw;
         }
 
-        #section2List {
+        #projectsList {
                 width: calc(100vw - 15px);
                 margin: 15px;
         }
