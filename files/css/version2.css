@@ -60,6 +60,13 @@ body {
         text-shadow: 5px 5px 50px black;
 }
 
+#moreLinks{
+    text-decoration: none !important;
+}
+#moreLinks > a {
+    text-decoration: none !important;
+}
+
 #navbar {
         position: absolute;
         bottom: 50px;
